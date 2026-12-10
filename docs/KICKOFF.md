@@ -7,6 +7,10 @@ roadmap. This file gives you the exact steps and the prompts to paste.
 > **Only have a ZIP?** Attach it **once** to create the project, then work from the repository
 > from then on. Use **Prompt F** at the bottom and the ZIP checklist that follows it. Here the
 > code is already in the repo, so attaching the ZIP again only creates a second, disposable copy.
+>
+> **Want two models to review the code instead (Compare mode)?** See
+> [`COMPARE-MODE.md`](COMPARE-MODE.md) and build the attachable file with
+> `npm run pack:compare -- <file>`.
 
 ---
 

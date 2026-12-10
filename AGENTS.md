@@ -29,6 +29,7 @@ npm run start        # serve the production build
 npm run db:push      # push Drizzle schema to DATABASE_URL
 npm run db:seed      # seed blog posts + FAQs (resets those two tables)
 bash scripts/bootstrap-from-zip.sh <file.zip>   # only when the session starts from an attached ZIP
+npm run pack:compare -- <file>                  # one-file context pack for Arena Compare mode
 ```
 
 `npm run verify` is the definition of done. Do not report a task finished while it fails.

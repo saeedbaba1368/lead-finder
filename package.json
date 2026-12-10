@@ -11,6 +11,7 @@
     "test:unit": "node --conditions=react-server --import tsx --test tests/contentPages.unit.test.mts",
     "test:http": "node --conditions=react-server --import tsx --test tests/landing-pages.http.test.mts",
     "verify": "node scripts/verify.mjs",
+    "pack:compare": "node scripts/make-compare-pack.mjs",
     "db:push": "drizzle-kit push",
     "db:seed": "node scripts/seed.mjs"
   },

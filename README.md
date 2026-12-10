@@ -45,6 +45,7 @@ npm run verify                # typecheck → lint → 60 unit tests → product
 | `npm run test:http` | End-to-end checks against a running server (`BASE_URL=…`) |
 | `npm run db:push` · `npm run db:seed` | Apply the Drizzle schema · seed blog + FAQs |
 | `bash scripts/bootstrap-from-zip.sh <file.zip>` | Safely unpack an attached ZIP at the repo root (skips `node_modules/`, `.next/`, `.env`; never overwrites) |
+| `npm run pack:compare -- <file>` | Build a one-file context pack (rules + source + prompt) to attach in Compare mode |
 
 ## Project layout
 

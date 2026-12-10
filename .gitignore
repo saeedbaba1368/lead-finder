@@ -35,3 +35,6 @@ yarn-error.log*
 
 # Local archives (the original upload is already tracked)
 *.zip
+
+# Generated Compare-mode context packs
+compare-packs/
